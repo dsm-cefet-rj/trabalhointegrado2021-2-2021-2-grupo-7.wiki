@@ -7,3 +7,5 @@
 4 - Casos de Uso: Manutenção de Cliente (CRUD), Manutenção de Barbeiro (CRUD), Manutenção de Agendamento (CRUD) e Manutenção de Serviços (CRUD).
 
 5 - Entidades: Cliente, Barbeiro, Agendamento e Serviços.
+
+Telas: Menu de serviços, Horários disponíveis, Agendamento e Relatório de informações do agendamento.

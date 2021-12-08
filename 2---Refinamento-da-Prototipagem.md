@@ -22,3 +22,14 @@
 - Listar Cliente
 - Alterar Cliente
 - Deletar Cliente
+
+<br />
+
+## Responsável por entidade
+
+|   Entidade  | Responsável |
+|:-----------:|:-----------:|
+|   Serviço   |    Saulo    |
+| Agendamento |    Maycon   |
+|   Cliente   |  João Pedro |
+| Funcionário |   Juliana   |

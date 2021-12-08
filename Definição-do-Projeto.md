@@ -13,7 +13,7 @@ O cliente se informa dos serviços fornecidos, preços e horários disponíveis.
 - Manutenção de Agendamento (CRUD)
 - Manutenção de Serviço (CRUD)
 
-### 5. Entidades: 
+### 5. Entidades
 - Cliente
 - Funcionário
 - Agendamento

@@ -5,3 +5,20 @@
 <br />
 
 ## 2. Priorização dos Requisitos e definição de responsáveis por entidade/funcionalidade
+
+- Criar Funcionário
+- Listar Funcionário
+- Criar Serviço
+- Listar Serviço
+- Criar Agendamento
+- Listar Agendamento
+- Alterar Agendamento
+- Deletar Agendamento
+- Alterar Funcionário
+- Deletar Funcionário
+- Alterar Serviços
+- Deletar Serviços
+- Criar Cliente
+- Listar Cliente
+- Alterar Cliente
+- Deletar Cliente

@@ -1,3 +1,20 @@
+# Sumário Executivo
+A Barbearia Corte Certo é uma plataforma digital com o objetivo de facilitar o agendamento de serviços em barbearias visando facilitar tanto para o cliente, quanto para os funcionários.  Para isso, o programa irá informar os horários disponíveis e os preços para o cliente, que então irá escolher o que mais for adequado para sua demanda. 
+
+# Benefícios
+
+* Agilização do processo de agendamento. 
+
+* O cliente pode realizar o agendamento da sua casa, sem precisar ir para a barbearia. 
+
+* Maior organização dos serviços agendados. 
+
+# Riscos
+
+* Os clientes podem não se adaptar com a plataforma online. 
+
+* Já existe um grande número de programas que realizam agendamento pela internet. 
+
 # Planilha
 
 Na tabela está presente o VPL, período de retorno e o índice benefício-custo.
@@ -31,12 +48,4 @@ Na tabela está presente o VPL, período de retorno e o índice benefício-custo
 |24|R$ 156.310,17|R$ 53.463,24|R$ 102.846,93|R$ 535.919,36|SIM|1,4103|
 
 Link para planilha mais detalhada: https://docs.google.com/spreadsheets/d/10iPU9p9UBtMOHb64s_C-EOrzlJYTqbTRwUL5YzbaZPg/edit?usp=sharing
-
-# Benefícios
-
-
-# Riscos
-
-
-
 

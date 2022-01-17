@@ -1,6 +1,6 @@
 # WBS (EAP - Estrutura analítica do projeto)
 
-![](https://cdn.discordapp.com/attachments/887142340559532103/925112211427455066/unknown.png)
+![](https://cdn.discordapp.com/attachments/887142340559532103/932760756317982790/unknown.png)
 
 # Cronograma
 
